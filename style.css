@@ -1,0 +1,41 @@
+body{
+  margin:0;
+  background-color: #dc0f0f;
+  font-family: georgia, serif;
+  color: #ffffff;
+  #header {
+  background-color: #dc0f0f;
+    text-align: center;
+    padding:50px 20px
+  }
+  #footer{
+    background-color: #095c67;
+    text-align: center;
+    padding: 40px 20px;
+    color: #b5c9c6
+  }
+  #footer p{
+  margin: 6px 0;
+  }
+  .category{
+    padding: 50px 20px
+  }
+  #meals{
+    background-color: #ffd000
+  }
+  #staters h2,
+  #starters .price {
+    color: #7fd1c1
+}
+#mains {
+  background-color:#ff0404
+}
+  #mains .price {
+    color: #ffffff
+  }
+  #sauces-and-sides{
+    background-color: #ffc800
+  }
+  #desserts h2,
+  #desserts.price
+  color:
